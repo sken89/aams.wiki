@@ -6,3 +6,6 @@
 
 ### メンバー
 テキストが入ります。
+
+### カードのリンク
+https://github.com/sasaken501/aams/projects/2#card-3818963
